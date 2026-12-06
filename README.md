@@ -91,4 +91,30 @@ The second phase focused on transforming the analysis into an interactive busine
 
 ## Project Workflow
 
-1. Dataset
+1. Dataset Collection and Inspection
+2. Data Cleaning and Preparation
+3. Exploratory Data Analysis
+4. SQL-Based Data Analysis
+5. Power BI Dashboard Development
+6. Business Insights and Reporting
+
+## Limitations
+
+- Some missing values could not be reliably recovered.
+- Certain numerical recoveries relied on the assumption that Total Amount = Product Price × Quantity.
+- Records with missing dates could not be included in monthly trend analysis.
+- Recorded sales amounts do not represent net revenue or profit.
+
+## Dataset Availability
+
+The cleaned dataset is not included in this public repository. The project notebooks and reports document the analysis, subject to applicable data-sharing permissions.
+
+## Author
+
+**Mohd Rahil**
+
+Data Analytics | Python | SQL | Power BI
+
+---
+
+*This project demonstrates an end-to-end data analytics workflow, from raw data inspection and preparation to business intelligence reporting.*
